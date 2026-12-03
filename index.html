@@ -140,6 +140,19 @@
   height: 65px;
   object-fit: contain;
 }
+    .whatsapp-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.whatsapp-button img {
+  display: block;
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
   </style>
 </head>
 
@@ -176,12 +189,13 @@
         ☎ Chiama
       </a>
 
-      <a class="button secondary"
-         href="https://wa.me/3483243798"
-         target="_blank"
-         rel="noopener noreferrer">
-        💬 Contatta su WhatsApp
-      </a>
+      <a class="button secondary whatsapp-button"
+   href="https://wa.me/3483243798"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contatta su WhatsApp">
+   <img src="whatsapp.svg" alt="WhatsApp">
+   </a>
 
       <a class="button secondary"
          href="mailto:luca.wineproject@gmail.com">
